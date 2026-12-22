@@ -5,8 +5,8 @@
 ---
 
  💫 About Me
-🌱 I’m currently learning MERN Stack and Open Source Contribution  
-🎓 3rd Year B.Tech CSE Student passionate about building full-stack projects  
+🌱 I’m currently learning the MERN Stack and Open Source Contribution  
+🎓 Final-year B.Tech CSE Student passionate about building full-stack projects  
 💻 Love creating interactive, user-friendly web apps  
 🎯 Goal: Contribute to GSSoC 2026 and collaborate with awesome devs  
 
